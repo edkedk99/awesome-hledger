@@ -67,6 +67,7 @@ Beautiful and graphical applications to manage journal files
 
 - [hledger-web](https://hledger.org/1.29/hledger-web.html) - Official web interface for hledger.
 - [MoLe](https://mole.ktnx.net/) - Android front end to hledger-web
+- [Ledgeline](https://github.com/zmre/ledgeline) - Comprehensive cross-platform hledger GUI
 
 ## Add/Edit Transactions
 
